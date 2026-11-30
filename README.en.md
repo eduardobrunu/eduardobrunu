@@ -13,7 +13,7 @@ I build APIs and integrations for inventory and sales operations. At Microton, I
 
 ## Explore the code
 
-- **[Poker Manager](https://github.com/eduardobrunu/poker-manager)** — A Next.js app for tracking poker sessions and bankroll. See how sessions are [stored in Supabase](https://github.com/eduardobrunu/poker-manager/blob/main/lib/session-api.ts) and how the [bankroll calculations](https://github.com/eduardobrunu/poker-manager/blob/main/lib/bankroll-calculator.ts) work.
+- **[Poker Manager](https://github.com/eduardobrunu/poker-manager)** — A Next.js app for tracking poker sessions and bankroll. Explore [session tracking and history](https://github.com/eduardobrunu/poker-manager/blob/main/lib/session-api.ts) and the [bankroll calculations](https://github.com/eduardobrunu/poker-manager/blob/main/lib/bankroll-calculator.ts).
 - **[Empório Modelo](https://github.com/eduardobrunu/emporiomodelo)** — A responsive catalog built with HTML, CSS and JavaScript. The [cart implementation](https://github.com/eduardobrunu/emporiomodelo/blob/main/script.js) shows how shoppers adjust quantities and send an order via WhatsApp.
 
 ## Professional experience

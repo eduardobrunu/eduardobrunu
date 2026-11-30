@@ -13,7 +13,7 @@ Desenvolvo APIs e integrações para operações de estoque e vendas. Na Microto
 
 ## Por dentro do código
 
-- **[Poker Manager](https://github.com/eduardobrunu/poker-manager)** — Aplicação em Next.js para acompanhar sessões de poker e a evolução da banca. Veja como as sessões são [persistidas no Supabase](https://github.com/eduardobrunu/poker-manager/blob/main/lib/session-api.ts) e como funcionam os [cálculos de banca](https://github.com/eduardobrunu/poker-manager/blob/main/lib/bankroll-calculator.ts).
+- **[Poker Manager](https://github.com/eduardobrunu/poker-manager)** — Aplicação em Next.js para acompanhar sessões de poker e a evolução da banca. Explore o [registro e o histórico de sessões](https://github.com/eduardobrunu/poker-manager/blob/main/lib/session-api.ts) e os [cálculos de banca](https://github.com/eduardobrunu/poker-manager/blob/main/lib/bankroll-calculator.ts).
 - **[Empório Modelo](https://github.com/eduardobrunu/emporiomodelo)** — Catálogo responsivo em HTML, CSS e JavaScript. A [implementação do carrinho](https://github.com/eduardobrunu/emporiomodelo/blob/main/script.js) mostra como o cliente ajusta quantidades e envia o pedido pelo WhatsApp.
 
 ## Cases profissionais
