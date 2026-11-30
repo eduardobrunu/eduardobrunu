@@ -11,3 +11,10 @@
 - [Empório Modelo](https://github.com/eduardobrunu/emporiomodelo) — A catalog with a [JavaScript cart](https://github.com/eduardobrunu/emporiomodelo/blob/main/script.js) for assembling orders and sending them via WhatsApp.
 
 Available for remote roles.
+
+## Open-source walkthroughs
+
+- **Bagisto · Laravel** — Follow a storefront order through fulfillment. [Upstream project](https://github.com/bagisto/bagisto)
+- **Medusa · TypeScript** — Explore inventory reservations with two carts competing for the last unit. [Upstream project](https://github.com/medusajs/medusa)
+
+[Setup and walkthroughs in Portuguese](./pedidos-e-estoque.md)

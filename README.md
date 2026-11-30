@@ -11,3 +11,10 @@
 - [Empório Modelo](https://github.com/eduardobrunu/emporiomodelo) — Catálogo com [carrinho em JavaScript](https://github.com/eduardobrunu/emporiomodelo/blob/main/script.js) para montar pedidos e enviá-los pelo WhatsApp.
 
 Disponível para oportunidades remotas.
+
+## Open source na prática
+
+- **Bagisto · Laravel** — Do pedido na loja à expedição no painel administrativo. [Projeto original](https://github.com/bagisto/bagisto)
+- **Medusa · TypeScript** — Reserva de estoque quando dois carrinhos disputam a última unidade. [Projeto original](https://github.com/medusajs/medusa)
+
+[Explorar os dois fluxos, com instalação e links para o código](./pedidos-e-estoque.md)
