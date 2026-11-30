@@ -1,9 +1,9 @@
 [Português](./README.md)
 
-## Professional experience
+## Professional experience · Logistics and sales
 
-- [Warehouse management system](https://ebruno.dev.br/#wms) — I worked on order validation, inventory and shipping workflows in a system integrated with Radar ERP.
-- [Sales portal](https://ebruno.dev.br/#portal) — I built Laravel integrations to query the central API and adapt its data for the portal.
+- [Warehouse management system](https://ebruno.dev.br/#wms) — I developed and maintained warehouse workflows from order entry through shipping. I refined inventory checks and investigated communication failures between the warehouse system and Radar ERP.
+- [Sales portal](https://ebruno.dev.br/#portal) — I developed the Laravel layer for a portal used to look up products and sales data. It delegated authentication to the central API and prepared responses for the interface.
 
 ## Projects with public source code
 

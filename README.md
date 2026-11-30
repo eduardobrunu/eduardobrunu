@@ -1,9 +1,9 @@
 [English](./README.en.md)
 
-## Experiência profissional
+## Experiência profissional · Logística e vendas
 
-- [WMS integrado ao ERP Radar](https://ebruno.dev.br/#wms) — Trabalhei na validação de pedidos, no inventário e na expedição.
-- [Portal de vendas](https://ebruno.dev.br/#portal) — Desenvolvi integrações em Laravel para consultar a API central e adaptar os dados ao portal.
+- [WMS integrado ao ERP Radar](https://ebruno.dev.br/#wms) — Desenvolvi e mantive fluxos do sistema de gestão de armazém, do pedido à expedição. Ajustei validações de estoque e investiguei falhas na comunicação com o ERP.
+- [Portal de vendas](https://ebruno.dev.br/#portal) — No portal usado para consultar produtos e dados comerciais, desenvolvi a camada em Laravel que encaminhava a autenticação à API central e preparava as respostas para a interface.
 
 ## Projetos com código público
 
