@@ -5,7 +5,7 @@
 
 [Português](./README.md) · **English**
 
-I build APIs and integrations for inventory and sales operations. At Microton, I worked on a warehouse management system connected to Radar ERP and a Laravel backend for a sales portal.
+I am a backend developer with experience building REST APIs and integrating systems. I worked on order and shipping workflows in a warehouse management system integrated with Radar ERP and on the Laravel backend of a sales portal. I am currently available for remote backend roles.
 
 **PHP / Laravel · Node.js / TypeScript · PostgreSQL / MySQL**
 

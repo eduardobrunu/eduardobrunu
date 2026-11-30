@@ -5,7 +5,7 @@
 
 **Português** · [English](./README.en.md)
 
-Desenvolvo APIs e integrações para operações de estoque e vendas. Na Microton, trabalhei nos fluxos de pedidos e expedição de um WMS integrado ao ERP Radar e no back-end em Laravel de um portal de vendas.
+Sou desenvolvedor back-end com experiência em APIs REST e integrações entre sistemas. Trabalhei com pedidos e expedição em um WMS integrado ao ERP Radar e com Laravel no back-end de um portal de vendas. Hoje estou disponível para oportunidades remotas em back-end.
 
 **PHP / Laravel · Node.js / TypeScript · PostgreSQL / MySQL**
 
